@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+list-style: none;
+}
+
+body{
+font-family: 'Bebas Neue', cursive;
+}
+
+p {
+font-family: Arial, Helvetica, sans-serif;
+text-align: justify;
+}
+
+.container {
+max-width: 1200px;
+margin: 0 auto;
+}
+
+.header {
+background: linear-gradient(
+180 deg,
+rgb(50, 237, 100) 0%,
+rgb(235, 42, 200) 51%,
+rgb(211, 25, 136) 100%);
+min-height: 60vh;
+display: flex;
+align-items: center;
+}
+.menu {
+position: absolute;
+top: 10px;
+left: 0;
+right: 0;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+/*Aqui se modifica el logo*/
+.logo img {
+width: 60px;
+}
+.menu .navbar ul li {
+position:relative;
+float: left;
+}
+
+/*Aqui se modifica el menu de incio,servicios y contacto*/
+.menu .navbar ul li a {
+font-size: 28px;
+padding: 20px;
+color:#0f0f0f;
+display: block;
+font-weight: bold;
+}
+
+/*El hover del menu. Inicio, servicios y productos*/
+.menu .navbar ul li a:hover {
+color: #3927e0;
+}
+
+.socials-1 img {
+width: 30px;
+margin-right: 15px;
+}
+
+menu {
+display: none;
+}
+
+.menu-icono {
+width: 20px;
+}
+
+.menu-label {
+cursor: pointer;
+display: none;
+}
+
+.header-content {
+padding: 100px 0;
+display: flex;
+align-items: center;
+}
+
+/*Se modifica el tama;o de letra del encabezado. LIMONADA DEL 4CPGM*/
+.header-txt {
+width: 60%;
+padding-right: 100px;
+}
+/*Se modifica la imagen ab2 de la naranja del segundo apartado*/
+img.ab3 {
+width: 130px;
+height: 60px;
+}
+/*Se modifica la letra del encabezado LIMONADA 4CPGM*/
+.header-txt h1 {
+font-size: 100px;
+line-height: 150px;
+color: #07e112;
+margin-bottom: 25px;
+}
+/*Se modifica el color de letra de la primera informacion de Limonada*/
+p {
+font-size: 18px;
+color: #0f0f0f; 
+margin-bottom: 35px;
+}
+/*Se modifica el primer boton */
+.btn-1 {
+display: inline-block;
+padding: 14px 30px;
+background-color: #d01717;
+color: #111111;
+border-radius: 25px;
+font-size: 18px;
+
+}
+/*Cambia el hover/color  del boton 1*/
+.btn-1:hover {
+background-color: rgb(13, 220, 58);
+}
+   
+.header-img {
+width: 60%;
+text-align: center;
+}
+/*Cambia el tama;o de la imagen header/botella de la limonada*/
+.header-img img {
+width: 600px;
+}
+/*Cambia el color y tama;o de fondo del segundo apartado*/
+.about {
+padding: 100px 0;
+background-color: #5fa047;
+
+}
+.about-content {
+display: flex;
+position: relative;
+}
+   /*Hoja uno , modificacion de tama;o y posicion*/
+.ab1 {
+position: absolute;
+width: 100px;
+left: 0;
+top: 0;
+transform:  rotate(220 deg);
+}
+   /*Hoja dos , modificacion de tama;o y posicion*/
+.ab2 {
+position: absolute;
+width: 150px;
+left: 700px;
+top: 250px;
+transform: rotate(380 deg);
+}
+
+.ab3 {
+position: absolute;
+width: 150px;
+right: 0;
+}
+.about-img {
+width: 50%;
+text-align: center;
+}
+
+.about-img img {
+width: 400px;
+}
+
+.about-txt {
+width: 60%;
+}
+h2 {
+font-size: 30px;
+line-height: 50px
+color #d51414;
+margin-bottom: 25px;
+}
+.btn-2 {
+    display: inline-block;
+    padding: 16px 45px;
+    font-size: 18px;
+    background-color: #c84a43;
+    color: rgb(229, 247, 233);
+    border-radius: 29px;
+    border: 0;
+    font-family: 'beba neue', cursive;
+    cursor: pointer;
+}
+.btn-2:hover {
+    background-color: #0dbd71;
+}
+.information {
+    padding: 100px 400px 400px  400px;
+    text-align: center;
+    background-color: rgb(24, 25, 26);
+
+}
+.information.container {
+    position: relative;
+
+}
+
+.in1 {
+    position: absolute;
+    width: 100px;
+    left: 0;
+    right: 0;
+    height: 200px;
+    transform:  rotate(220deg);
+
+}
+.in3 {
+    position: absolute;
+    width: 300px;
+    right: 0;
+    top:200;
+    transform:  rotate(40deg);
+}
+.in2 {
+  position: absolute;
+  width: 100px;
+  left: 0;
+  top: 230px;
+  transform:  rotate(220deg);
+}
+
+.contact {
+    padding: 50px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.contact-table {
+    padding: 25px;
+    box-shadow: 0 0 20px rgb(0, 0, 0.2);
+    text-align: center;
+    width: 700px;
+    margin-top: 300px;
+    
+}
+.contact-table span {
+    font-size: 40px;
+    color:#17411c; 
+    margin-bottom: 25px;
+
+}
+
+.contact-table span {
+font-size: 40px;
+color:#592208; 
+}
+.contact-table h3 {
+    font-size: 60px;
+    color:#0c0b0b; 
+    margin-bottom: 25px;
+
+}
+table {
+    text-align: left;
+
+}
+
+.ingredients {
+    border-collapse: collapse;
+    width: 100%;
+
+}
+ .ingredients td, .ingredients th {
+    border: 1px solid #485c19;
+    padding: 8px;
+ }
+.ingredients tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+.ingredients tr:hover {
+    background-color: #a81616;
+}
+.ingredients th {
+    padding: 12px 0;
+    text-align: left;
+}
+
+form {
+    display: flex;
+}
+.campo {
+    padding: 17px 35px;
+    background-color:#f2f2f2;
+    border-radius: 25px;
+    margin-right: 15px;
+    border: 1px solid #e8e8e8;
+    outline: none;
+    color: #000000;
+}
+.campo::placeholder {
+    color: #124619;
+}
+
+
+
+.form-content {
+    padding: 100px 0 70px 0;
+    text-align: center;
+}
+
+.form-content h2 {
+font-size: 50px;
+color: #7d8a7f;
+margin-bottom: 25px;
+
+}
+.footer {
+    border-top: 2px solid #929693;
+    padding: 50px 0 0;
+}
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.link-img {
+text-align: center;
+
+}
+
+.link-img img {
+    width: 70px;
+    margin-bottom: 50px;
+}
+.socials-2 img {
+    width: 30px;
+    margin: 10px;
+}
+.link h3 {
+    font-size: 22px;
+    color: #1a1b1a;
+    margin: 15px;
+}
+.link  {
+    font-size: 18px;
+    display: block;
+    color: #1a1b1a;
+    margin-bottom: 20px;
+}
+
+.link a:hover {
+    color: #cf1bab;
+}
+.footer-copy {
+    padding: 25px 0;
+    text-align: center;
+    border-top: 1px solid #e8e8e8;
+}
+.footer-copy p {
+    color: #7c7c7c;
+    font-size: 16px;
+    margin: 0;
+
+}
+
+@media(max-width:991px) {
+    .menu {
+        top: 0;
+        padding: 30px;
+
+    }
+    .menu label {
+        display: initial;
+    }
+    .socials-1 {
+        display: none;
+    }
+    .menu .navbar {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: #0c0b0b;
+      display: none;
+    }
+    .menu .navbar ul li {
+      width: 100%;
+    }
+    .menu .navbar ul li  a {
+        color: #ffff;
+    
+    }
+    #menu:checked ~ .navbar {
+        display: initial;
+    }
+    .header {
+        min-height: 0vh;
+    }
+    .header-content {
+        padding: 130px 30px 80px 30px;
+        flex-direction: column;
+    }
+    .header-txt {
+        width: 100%;
+        padding-right: 0;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    .header-txt h1 {
+        font-size: 90px;
+        line-height: 100px;
+    }
+    .header-img {
+        width: 100%;
+    }
+    .header-img img {
+width: 250px;
+}
+.about {
+padding: 30px;
+}
+.about-content {
+flex-direction: column;
+}
+.ab1, .ab2 , .ab3 {
+display: none;
+}
+.about-img {
+width: 100%;
+order: 2;
+}
+.about-img img {
+width: 250px;
+}
+    
+.about-txt {
+width: 100%;
+text-align: center;
+}
+h2 {
+font-size: 70px;
+line-height: 80px;
+}
+.information {
+padding: 30px 30px 100px 30px;
+}
+.in1, .in2 , .in3 {
+display: none;
+}
+.contact {
+padding: 30px;
+}
+.contact-table {
+width: 100%;
+margin-top: -120px;
+}
+.form-content {
+padding: 30px;
+}
+form {
+flex-direction: column;
+}
+.campo {
+margin-bottom: 20px;
+}
+.footer {
+padding: 30px 30px 0 30px;
+}
+.footer-links {
+flex-direction: column;
+text-align: center;
+}
+.link-img {
+margin-bottom: 15px;
+}
+
+}
